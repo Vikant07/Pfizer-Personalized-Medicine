@@ -1,53 +1,36 @@
-# Pfizer Personalized Medicine Dashboard – Power BI Project
+# Personalized Medicine Analytics Dashboard
 
-## 🧬 Project Overview
+**Power BI portfolio project | Healthcare data visualisation**
 
-This project explores Pfizer's Personalized Medicine Initiative using clinical trial and genomic data to derive actionable insights that can drive **precision treatment strategies**. The Power BI dashboard visualizes patient demographics, genetic markers, drug response, and side effects to support personalized and safer drug development.
+This repository contains a Power BI dashboard and a screenshot presented under the theme of personalised medicine. It is a visualisation exercise, not a clinical study or validated medical decision-support system.
 
----
+> **Important clinical-scope limitation:** The repository currently contains the PBIX file and one screenshot, but does not include the underlying dataset, data dictionary, source citations, Python/SQL preparation code, or documented study methodology. The figures and comparisons displayed in the dashboard have not been independently verified from source data here. They must not be interpreted as evidence of treatment effectiveness, genetic causation, survival benefit, or safe dosing.
 
-## 🎯 Problem Statement
+## Repository contents
+| Asset | File |
+|---|---|
+| Power BI dashboard | [Pfizer’s Personalized Medicine.pbix](Pfizer%E2%80%99s%20Personalized%20Medicine.pbix) |
+| Dashboard screenshot | [Screenshot 2025-05-18 102611.jpg](Screenshot%202025-05-18%20102611.jpg) |
 
-Most drug treatments follow a one-size-fits-all model, but not all patients respond the same way. This dashboard aims to:
-- Analyze **patient demographics** (age, gender, ethnicity) impacting treatment
-- Understand **genetic markers** affecting progression-free survival
-- Identify **side effect patterns** by drug and demographic
-- Recommend **dose optimization** based on age and response rates
+## Intended analytical themes
+- Patient and trial cohort summaries.
+- Descriptive comparisons across demographic groups.
+- Visual exploration of response and side-effect fields, if those variables are present and properly defined in the source data.
+- Clear communication of sample sizes, missingness, definitions, and uncertainty.
 
----
+## What is required before this project can support stronger claims
+1. Cite the exact public or synthetic dataset, its licence, version, and source documentation.
+2. Add a data dictionary defining outcome fields, denominators, treatment groups, and follow-up periods.
+3. Explain cohort inclusion/exclusion criteria and missing-data handling.
+4. Recalculate each displayed metric from the source dataset and document the exact DAX measures.
+5. Avoid clinical recommendations, dose optimisation claims, or causal conclusions unless supported by appropriate clinical evidence and qualified review.
 
-## 📊 Dashboard Highlights
-
-![Dashboard Screenshot](https://github.com/Vikant07/Pfizer-Personalized-Medicine/blob/c614c3bf51a29d56587f2250a7d50e87def43555/Screenshot%202025-05-18%20102611.jpg)
-
-- 📌 **Success Rate by Gender & Age**: Females show a slightly higher success rate; age 18–30 group performs best.
-- 💊 **Survival Rate by Drug**: Drug B performs highest (15.16), followed by Drug D.
-- 🧬 **Mutation Status Analysis**: Positive genetic markers linked to higher survival.
-- ⚠️ **Side Effects by Drug**: Drug C shows highest side effect count.
-- 📈 **Success by Trial Phase**: Phase II trials have the highest success rate (15.25).
-
----
-
-## 🛠 Tools Used
-
-| Tool       | Purpose                                |
-|------------|----------------------------------------|
-| Power BI   | Dashboard & interactive data visuals   |
-| Excel      | Data cleaning and pre-processing       |
+## Scope and responsible interpretation
+- Dashboard associations do not establish clinical efficacy or causality.
+- Survival and response measures require precise endpoint definitions, censoring rules, follow-up windows, and study design context.
+- Demographic comparisons can be misleading when cohort sizes and confounders are not considered.
+- This project is for portfolio demonstration and should not be used for patient-care decisions.
 
 ---
-
-## 🧠 Insights Derived
-
-- Age and gender impact treatment outcomes significantly.
-- Genetic markers positively influence survival duration.
-- Drug efficacy does not always correlate with side effect frequency.
-- Trial Phase II appears to yield the most reliable results.
-
----
-
-## 🧠 Conclusion:
-The analysis highlights how clinical and genomic data can drive smarter, safer, and more personalized treatments.
- By identifying patterns across demographics, mutation status, and drug efficacy, this dashboard supports Pfizer’s vision of data-driven healthcare. It proves that even small insights can lead to life-saving decisions — when backed by the power of data.
-
-
+**Author:** Vikant Kumar
+**Project type:** Exploratory healthcare dashboard
